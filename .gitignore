@@ -1,0 +1,11 @@
+# 编译产物
+*.exe
+build_tmp/
+
+# 本地备份
+backup_*/
+
+# 运行时数据（默认位于 %LOCALAPPDATA%\TraeCheckinHelper，不在仓库内）
+accounts.json
+helper.log
+settings.ini
